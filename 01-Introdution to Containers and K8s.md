@@ -1,3 +1,6 @@
+
+
+
 ### **What is a Container?**  
 A **container** is like a **lunchbox** that holds everything needed for a meal. In software terms, a **container** is a lightweight package that includes an application and everything it needs to run (like code, system libraries, and dependencies). This ensures the application runs the same way, no matter where it's deployed.
 
